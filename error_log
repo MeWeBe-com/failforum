@@ -1,0 +1,186 @@
+[09-Jun-2021 23:20:43 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[09-Jun-2021 23:20:44 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[09-Jun-2021 23:20:44 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[09-Jun-2021 23:20:44 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[09-Jun-2021 23:23:36 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[09-Jun-2021 23:23:39 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[09-Jun-2021 23:23:39 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[09-Jun-2021 23:23:39 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[09-Jun-2021 23:24:05 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[09-Jun-2021 23:24:05 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[09-Jun-2021 23:24:05 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[09-Jun-2021 23:25:42 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[09-Jun-2021 23:25:42 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[09-Jun-2021 23:25:42 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[09-Jun-2021 23:25:42 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[09-Jun-2021 23:25:46 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[09-Jun-2021 23:25:46 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[09-Jun-2021 23:25:46 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[09-Jun-2021 23:25:46 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[09-Jun-2021 23:25:47 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[09-Jun-2021 23:25:47 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[09-Jun-2021 23:25:47 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[09-Jun-2021 23:25:47 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[09-Jun-2021 23:53:16 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[09-Jun-2021 23:53:16 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[09-Jun-2021 23:53:16 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[09-Jun-2021 23:53:16 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[09-Jun-2021 23:53:17 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[09-Jun-2021 23:53:17 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[09-Jun-2021 23:53:17 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[09-Jun-2021 23:53:17 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[09-Jun-2021 23:53:18 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[09-Jun-2021 23:53:18 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[09-Jun-2021 23:53:18 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[09-Jun-2021 23:53:18 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 05:01:04 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 09:18:51 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 10:23:42 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 12:00:06 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 20:12:46 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 20:20:59 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 21:16:11 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[10-Jun-2021 21:16:11 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[10-Jun-2021 21:16:11 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 21:16:11 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 21:16:36 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[10-Jun-2021 21:16:36 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[10-Jun-2021 21:16:36 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 21:16:36 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 21:22:17 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[10-Jun-2021 21:22:46 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[10-Jun-2021 21:28:50 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[10-Jun-2021 21:28:51 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[10-Jun-2021 21:28:58 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 21:28:58 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 21:34:53 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[10-Jun-2021 21:37:51 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[10-Jun-2021 21:37:51 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[10-Jun-2021 21:37:51 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[10-Jun-2021 21:37:51 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[10-Jun-2021 21:37:51 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[10-Jun-2021 21:37:51 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[10-Jun-2021 21:37:51 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 21:37:51 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 21:37:51 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 21:37:51 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 21:37:51 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 21:37:51 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 21:57:20 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[10-Jun-2021 22:12:58 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[10-Jun-2021 22:13:01 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[10-Jun-2021 22:13:15 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 22:13:15 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 22:16:00 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[10-Jun-2021 22:16:25 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[10-Jun-2021 22:16:49 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 22:22:46 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[10-Jun-2021 22:24:11 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[10-Jun-2021 22:24:26 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 22:24:27 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 22:38:07 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[10-Jun-2021 22:38:31 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[10-Jun-2021 22:38:31 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[10-Jun-2021 22:40:14 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[10-Jun-2021 22:40:14 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[10-Jun-2021 22:40:14 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 22:40:14 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 22:40:14 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[10-Jun-2021 22:40:14 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[10-Jun-2021 22:40:14 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 22:40:14 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 22:40:14 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[10-Jun-2021 22:40:14 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[10-Jun-2021 22:40:14 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 22:40:14 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 23:06:33 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[10-Jun-2021 23:07:02 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[10-Jun-2021 23:07:18 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[10-Jun-2021 23:13:18 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[10-Jun-2021 23:13:18 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[10-Jun-2021 23:13:18 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 23:13:18 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 23:13:19 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[10-Jun-2021 23:13:19 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[10-Jun-2021 23:13:19 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 23:13:19 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 23:13:21 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[10-Jun-2021 23:13:21 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[10-Jun-2021 23:13:21 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 23:13:21 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 23:24:35 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[10-Jun-2021 23:25:20 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[10-Jun-2021 23:25:34 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 23:25:47 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 23:25:47 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[10-Jun-2021 23:26:21 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[10-Jun-2021 23:29:09 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 23:29:09 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 23:31:28 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[10-Jun-2021 23:31:29 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[10-Jun-2021 23:31:32 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 23:31:36 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[10-Jun-2021 23:31:36 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[10-Jun-2021 23:32:19 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 23:32:19 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 23:32:22 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[10-Jun-2021 23:32:57 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[10-Jun-2021 23:32:58 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 23:32:58 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 23:44:08 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[10-Jun-2021 23:44:08 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[10-Jun-2021 23:44:08 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 23:44:08 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 23:44:09 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[10-Jun-2021 23:44:09 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[10-Jun-2021 23:44:09 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 23:44:09 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 23:44:09 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[10-Jun-2021 23:44:09 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[10-Jun-2021 23:44:09 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 23:44:09 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 23:44:09 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[10-Jun-2021 23:44:09 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[10-Jun-2021 23:44:09 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 23:44:09 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 23:44:18 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[10-Jun-2021 23:44:18 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[10-Jun-2021 23:44:18 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 23:44:18 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 23:46:04 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[10-Jun-2021 23:46:04 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[10-Jun-2021 23:46:04 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 23:46:04 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 23:46:24 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[10-Jun-2021 23:46:24 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[10-Jun-2021 23:46:24 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 23:46:24 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 23:47:43 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[10-Jun-2021 23:47:43 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[10-Jun-2021 23:47:43 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[10-Jun-2021 23:47:43 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[11-Jun-2021 05:09:46 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[11-Jun-2021 12:11:43 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[11-Jun-2021 12:11:43 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[11-Jun-2021 12:11:43 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[11-Jun-2021 12:11:43 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[11-Jun-2021 12:12:51 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[11-Jun-2021 12:12:51 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[11-Jun-2021 12:12:51 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[11-Jun-2021 12:12:51 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[11-Jun-2021 12:12:53 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[11-Jun-2021 12:12:53 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[11-Jun-2021 12:12:53 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[11-Jun-2021 12:12:53 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[11-Jun-2021 12:13:49 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[11-Jun-2021 12:13:49 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[11-Jun-2021 12:13:49 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[11-Jun-2021 12:13:49 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[11-Jun-2021 12:15:05 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[11-Jun-2021 12:15:05 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[11-Jun-2021 12:15:05 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[11-Jun-2021 12:15:05 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[11-Jun-2021 12:15:05 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 2
+[11-Jun-2021 12:15:05 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/config.php on line 4
+[11-Jun-2021 12:15:05 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4
+[11-Jun-2021 12:15:05 UTC] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/trafficsites/public_html/domains/failforum.net/connection/functions.mysql.php on line 4

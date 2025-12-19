@@ -1,0 +1,136 @@
+<nav class="navbar navbar-light navbar-vertical navbar-expand-xl">
+  <script>
+     var navbarStyle = localStorage.getItem("navbarStyle");
+     if (navbarStyle && navbarStyle !== 'transparent') {
+         document.querySelector('.navbar-vertical').classList.add(`navbar-${navbarStyle}`);
+     }
+  </script>
+  <div class="d-flex align-items-center">
+     <div class="toggle-icon-wrapper">
+        <button class="btn navbar-toggler-humburger-icon navbar-vertical-toggle" data-bs-toggle="tooltip" data-bs-placement="left" title="Toggle Navigation">
+        <span class="navbar-toggle-icon">
+        <span class="toggle-line"></span>
+        </span>
+        </button>
+     </div>
+     <a class="navbar-brand" href="{{ route('dashboard') }}">
+        <div class="d-flex align-items-center py-3">
+         <span>FailForum</span>
+        </div>
+     </a>
+  </div>
+  <div class="collapse navbar-collapse" id="navbarVerticalCollapse">
+     <div class="navbar-vertical-content scrollbar">
+        <ul class="navbar-nav flex-column mb-3" id="navbarVerticalNav">
+           <li class="nav-item">
+              <a class="nav-link @if (Route::current()->getName() == 'dashboard') active @endif" href="{{ route('dashboard') }}">
+                 <div class="d-flex align-items-center">
+                    <span class="nav-link-icon"><span class="fas fa-chart-pie"></span></span>
+                    <span class="nav-link-text ps-1">Dashboard</span>
+                 </div>
+              </a>
+           </li>
+           <li class="nav-item">
+              <!-- label-->
+              <div class="row navbar-vertical-label-wrapper mt-3 mb-2">
+                 <div class="col-auto navbar-vertical-label">
+                    App
+                 </div>
+                 <div class="col ps-0">
+                    <hr class="mb-0 navbar-vertical-divider">
+                 </div>
+              </div>
+              <!-- parent pages-->
+              <a class="nav-link dropdown-indicator" href="#Users" role="button" data-bs-toggle="collapse" aria-expanded="false" aria-controls="Users">
+                 <div class="d-flex align-items-center">
+                    <span class="nav-link-icon">
+                      <span class="fas fa-user"></span>
+                    </span>
+                    <span class="nav-link-text ps-1">
+                      Users
+                    </span>
+                 </div>
+              </a>
+              <ul class="nav collapse" id="Users">
+                 <li class="nav-item">
+                    <a class="nav-link @if(Route::current()->getName() == 'Users') active @endif" href="{{ route('Users') }}" data-bs-toggle=""
+                       aria-expanded="false">
+                       <div class="d-flex align-items-center"><span class="nav-link-text ps-1">All Users</span>
+                       </div>
+                    </a>
+                    <!-- more inner pages-->
+                 </li>
+                 <li class="nav-item">
+                    <a class="nav-link @if(Route::current()->getName() == 'CreateUser') active @endif" href="{{ route('CreateUser') }}" data-bs-toggle=""
+                       aria-expanded="false">
+                       <div class="d-flex align-items-center"><span class="nav-link-text ps-1">Add User</span>
+                       </div>
+                    </a>
+                    <!-- more inner pages-->
+                 </li>
+              </ul>
+
+               <!-- parent pages-->
+               <a class="nav-link dropdown-indicator" href="#Keywords" role="button" data-bs-toggle="collapse" aria-expanded="false" aria-controls="Users">
+                  <div class="d-flex align-items-center">
+                     <span class="nav-link-icon">
+                       <span class="fas fa-user"></span>
+                     </span>
+                     <span class="nav-link-text ps-1">
+                       Keywords
+                     </span>
+                  </div>
+               </a>
+               <ul class="nav collapse" id="Keywords">
+                  <li class="nav-item">
+                     <a class="nav-link @if(Route::current()->getName() == 'Keywords') active @endif" href="{{ route('Keywords') }}" data-bs-toggle=""
+                        aria-expanded="false">
+                        <div class="d-flex align-items-center"><span class="nav-link-text ps-1">All Keywords</span>
+                        </div>
+                     </a>
+                     <!-- more inner pages-->
+                  </li>
+                  <li class="nav-item">
+                     <a class="nav-link @if(Route::current()->getName() == 'CreateKeyword') active @endif" href="{{ route('CreateKeyword') }}" data-bs-toggle=""
+                        aria-expanded="false">
+                        <div class="d-flex align-items-center"><span class="nav-link-text ps-1">Add Keywords</span>
+                        </div>
+                     </a>
+                     <!-- more inner pages-->
+                  </li>
+               </ul>
+
+               <!-- parent pages-->
+               <a class="nav-link dropdown-indicator" href="#Articles" role="button" data-bs-toggle="collapse" aria-expanded="false" aria-controls="Users">
+                  <div class="d-flex align-items-center">
+                     <span class="nav-link-icon">
+                       <span class="fas fa-user"></span>
+                     </span>
+                     <span class="nav-link-text ps-1">
+                        Articles
+                     </span>
+                  </div>
+               </a>
+               <ul class="nav collapse" id="Articles">
+                  <li class="nav-item">
+                     <a class="nav-link @if(Route::current()->getName() == 'Articles') active @endif" href="{{ route('Articles') }}" data-bs-toggle=""
+                        aria-expanded="false">
+                        <div class="d-flex align-items-center"><span class="nav-link-text ps-1">All Articles</span>
+                        </div>
+                     </a>
+                     <!-- more inner pages-->
+                  </li>
+                  <li class="nav-item">
+                     <a class="nav-link @if(Route::current()->getName() == 'CreateArticle') active @endif" href="{{ route('CreateArticle') }}" data-bs-toggle=""
+                        aria-expanded="false">
+                        <div class="d-flex align-items-center"><span class="nav-link-text ps-1">Add Article</span>
+                        </div>
+                     </a>
+                     <!-- more inner pages-->
+                  </li>
+               </ul>
+
+          
+     </div>
+  </div>
+</nav>

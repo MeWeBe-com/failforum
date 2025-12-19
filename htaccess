@@ -1,0 +1,319 @@
+
+AddDefaultCharset UTF-8
+<IfModule mod_rewrite.c>
+RewriteEngine on
+
+RewriteRule ^category/(.*)/(.*)$ category.php?cat_name=$1&page_no=$2 [L]
+
+RewriteRule ^categorys/([^/]+)/([^/]+)/(.*)$ category.php?cat_name=$1&sub_cat_name=$2&page_no=$3 [L]
+
+RewriteRule ^article/(.*)/(.*)/(.*)$ inner.php?cat_name=$1&sub_cat_name=$2&article=$3 [L]
+RewriteRule ^article/(.*)/(.*)$ inner.php?cat_name=$1&article=$2 [L]
+
+RewriteRule ^search/$ search.php [L]
+
+RewriteRule ^awards$ awards.php [L]
+RewriteRule ^sitemap.xml$ sitemap.php [L]
+ErrorDocument 404 https://www.failforum.net/?moreinfohere
+
+Redirect 301 /black-ultimate-cropped-sweater-pri-62 /article/clothing-guide/black-ultimate-cropped-sweater
+
+Redirect 301 /ash-grey-ultimate-cropped-sweater-p-65 /article/womens-fashion/fashion-reviews/ash-grey-ultimate-cropped-sweater
+
+Redirect 301 /lauriell-black-wrap-front-crepe-midi-dress-p-119 /article/mens-getup/clothing-guide-for-men
+
+Redirect 301 /plus-white-disco-skinny-jeans-p-170 /article/clothing-guide/white-disco-skinny-jeans
+
+Redirect 301 /shopping_cart /article/mens-getup/mens-fashion-brands 
+ 
+Redirect 301 /white-stripe-tie-waist-t-shirt-dress-p-2 /article/clothing-guide/white-stripe-tie-waist-t-shirt-dress
+Redirect 301 /white-baggy-boyfriend-jeans-p-190 /article/clothing-guide/white-baggy-boyfriend-jeans
+  
+Redirect 301 /specials /article/best-brands/beauty-products
+   
+Redirect 301 /shape-white-mom-jeans-p-192 /article/clothing-guide/shape-white-mom-jeans
+
+Redirect 301 /sand-i-love-you-slogan-oversized-sweater-p-50 /article/clothing-guide/sand-i-love-you-slogan-oversized-sweater
+  
+Redirect 301 /red-wrap-tea-dress-p-110 /article/clothing-guide/red-wrap-tea-dress
+  
+Redirect 301 /red-leopard-print-oversized-t-shirt-dress-p-10 /article/womens-fashion/fashion-reviews/red-leopard-print-oversized-t-shirt-dress
+  
+Redirect 301 /products_new /article/interior-design/difference-between-interior-designer-and-interior-decorator
+  
+Redirect 301 /mid-wash-extreme-knee-rip-slim-jean-p-176 /article/best-brands/mid-wash-extreme-knee-rip-slim-jean
+  
+Redirect 301 /lilac-stripe-oversized-boyfriend-t-shirt-dress-pr-34 /article/mens-getup/lilac-stripe-oversized-boyfriend-t-shirt-dress
+  
+Redirect 301 /khaki-vertical-stripe-oversized-boyfriend-t-shirt-dress-p-31 /article/clothing-guide/khaki-vertical-stripe-oversized-boyfriend-t-shirt-dress
+  
+Redirect 301 /katalea-dark-lime-twist-front-silky-shirt-dress-p-118 /article/clothing-guide/katalea-dark-lime-twist-front-silky-shirt-dress
+  
+Redirect 301 /emerald-green-striped-oversized-boyfriend-t-shirt-dress-pr-29 /article/clothing-guide/emerald-green-striped-oversized-boyfriend-t-shirt-dress
+  
+Redirect 301 /emerald-green-slinky-ruched-one-shoulder-longline-midi-dress-p-128 /article/clothing-guide/emerald-green-slinky-ruched-one-shoulder-longline-midi-dress
+ 
+Redirect 301 /black-velvet-draped-wrap-detail-bandeau-maxi-dress-p-103 /article/clothing-guide/black-velvet-draped-wrap-detail-bandeau-maxi-dress
+ 
+Redirect 301 /basic-white-square-neck-jersey-vest-top-p-239 /article/womens-fashion/fashion-reviews/white-square-neck-jersey-vest-top
+ 
+Redirect 301 /story.php?title=strony-internetowe-5 /article/interior-design/interior-design
+ 
+Redirect 301 		/posts/sinoscope-distributor		/article/instruments/sinoscope-distributor
+Redirect 301 		/profile/brijesh_rudani_seo_expert		/article/brijest-rudani/brijesh-rudani
+Redirect 301 		/category/womens-fashion/		/article/womens-fashion/womens-fashion
+Redirect 301 		/index.php/Cheap_Jordans_98746?page_no=2		/article/clothing-guide/clothing-guide
+Redirect 301 		/cobalt-print-satin-kimono-maxi-dress-p-99		/article/teen-fashion/cobalt-print-satin-kimono-maxi-dress
+Redirect 301 		/posts/buyviagra100mgonline		/article/medicine/buy-viagra-100mg-online
+Redirect 301 		/index.php/35_Best_Online_Clothing_Shop_For_Guys		/article/fountains/floating-pond-fountains
+Redirect 301 		/posts/maui-photographers		/article/photographers/maui-photographers
+Redirect 301 		/category/mens-getup/		/article/mens-fashion/mens-getup
+Redirect 301 		/index.php/Win_The_Lotto_Lottery		/article/jackpot/win-the-lotto-lottery
+Redirect 301 		/forum/index.php		/article/forums/discuz
+Redirect 301 		/profile/11334/20		/article/social/25-social-bookmarking-sites
+Redirect 301 		/posts/affordabe-resume		/article/content/affordable-resume
+Redirect 301 		/forum/viewthread.php?tid=48396		/article/virus/sars
+Redirect 301 		/by-akira-toriyama-dragon-ball-super-vol-3.pdf		/article/poeple/akira-toriyama
+Redirect 301 		/post/44344/Nostalgia-Artists-		/article/art/nostalgia-artists
+Redirect 301 		/article/womens-fashion/beauty/eyeshadow-palettes-worth-purchasing		/article/womens-fashion/beauty/eye-palletes
+Redirect 301 		/profile/mr_unityassets4free		/article/gaming/unity-assets-for-free
+Redirect 301 		/categories/Electronics		/article/electronics/electronics
+Redirect 301 		/profile/remeddy_pharmact		/article/medical/discreet-online-pharmacy
+Redirect 301 		/categories/Sports		/article/sports/sports
+Redirect 301 		/forum/forumdisplay.php?fid=191&page=2		/article/plants/aloe-arborescens
+Redirect 301 		/forum/viewthread.php?tid=1660867&extra=page%3D1&frombbs=1		/article/companies/taiwan-mobile-company
+Redirect 301 		/index.php/Keefektifan_Dan_Peran_Dari_Casino_Online		/article/jackpot/casino
+Redirect 301 		/index.php/Month_32:_Healed_My_Urinary_Tract_Kidney_Infection_NATURALLY_In_A_Single_WEEK		/article/medical/how-to-heal-urinary-tract-infections
+Redirect 301 		/subcategory/accessories/jewelery/1		/article/accessories/jewelry/jewelry
+Redirect 301 		/black-sleeveless-raw-edge-split-t-shirt-dress-p-18		/article/womens-fashion/black-sleeveless-raw-edge-split-t-shirt-dress
+Redirect 301 		/categories/Energy		/article/energy/energy
+Redirect 301 		/categories/SEO		/article/seo/seo
+Redirect 301 		/profile/kit_lim		/article/people/kit-lim
+Redirect 301 		/posts/best-networking-company		/article/social/networking-companies
+Redirect 301 		/profile/pridezoom_seo		/article/social/pride-zoom-agency
+Redirect 301 		/forum/forumdisplay.php?fid=191		/article/software/computer-software
+Redirect 301 		/forum/viewthread.php?tid=8&extra=page%3D62		/article/news/double-decker
+Redirect 301 		/index.php/Soccer_Betting_-_How_To_Optimize_Your_Bets		/article/sports/soccer
+Redirect 301 		/index.php/Cryptocurrency_Trading_Platform_Kraken_Comes_Up_With_2FA_Required_And_Forms_Fresh_Protection_Lab		/article/jackpot/cryptocurrency
+Redirect 301 		/posts/top-ransomware-removal		/article/seo/ransomware
+Redirect 301 		/categories/Web		/article/web/web
+Redirect 301 		/index.php/User:JRDLavon4571		/article/poeple/faith
+Redirect 301 		/profile/39563		/article/people/lisa-smith
+Redirect 301 		/forum/viewthread.php?tid=1678986		/article/people/doctor-zhao-hanqing
+Redirect 301 		/index.php/Can_Psychic_Readings_Really_Solution_Everything_That_Issues_My_Adore_Lifestyle		/article/reading/psychic-readings
+Redirect 301 		/categories/Bussiness		/backoffice/articleslist.php
+Redirect 301 		/profile/vu_kien		/article/people/kien-vu
+Redirect 301 		/profile/pradeep_singh		/article/people/paradeep-singh
+Redirect 301 		/forum/viewthread.php?tid=354543		/article/china/china-as-superpower
+Redirect 301 		/index.php/10_Layanan_Katering_Terbaik_Di_Sekitar_Saya_Catering_Pernikahan_Murah		/article/services/catering-services
+Redirect 301 		/profile/rahul_kumar_1		/article/people/rahul-kumar
+Redirect 301 		/forum/viewthread.php?tid=1684037&extra=page%3D1&frombbs=1		/article/things/real-or-fake-ray-ban
+Redirect 301 		/category/Organization		/article/business/organizations-in-usa
+Redirect 301 		/index.php/Handy_Information_That_Will_Help_You_To_Become_Successful_Bettor		/article/jackpot/betting
+Redirect 301 		/posts/lenovo-laptops-win10		/article/electronics/lenovo-thinpad
+Redirect 301 		/posts/backlink-website-list		/article/web/backlink-website-list
+Redirect 301 		/categories/Education		/article/content/education
+Redirect 301 		/profile/globalweb_seo		/article/companies/nksa-company
+Redirect 301 		/forum/viewthread.php?tid=600938&extra=page%3D1		/article/software/windows-7
+Redirect 301 		/forum/viewthread.php?tid=1370976		/article/skin-care/skincare-routine
+Redirect 301 		/categories/Wholesale		/article/business/wholesale
+Redirect 301 		/profile/moonrocksandruntz420_shop		/article/people/gary-wood
+Redirect 301 		/index.php/Picking_Getting_Species_Of_Dog		/article/animals/standard-poodle-dog
+Redirect 301 		/index.php/Best_Work_From_Their_Home_Jobs_Online_-_Online_Jobs_For_College_Kids_And_More		/article/services/work-from-home-jobs
+Redirect 301 		/profile/veena_solomon		/article/people/veena-soloman
+Redirect 301 		/profile/nikola_kovacevic		/article/people/nikola-kovacevic
+Redirect 301 		/forum/viewthread.php?tid=1371334		/article/news/zodiac-signs
+Redirect 301 		/forum/viewthread.php?tid=302123		/article/things/backpack
+Redirect 301 		/profile/mohit_sharma_1		/article/people/mohit-sharma
+Redirect 301 		/profile/manmohan_singh		/article/people/manmohan-singh
+Redirect 301 		/index.php/Oslo_Communication_Agence_De_Communication_Paris		/article/services/agencies-in-oslo
+Redirect 301 		/index.php/5_Causes_To_Attempt_Natural_Cure_Before_Remedy		/article/medical/natural-remedies
+Redirect 301 		/forum/viewthread.php?tid=1291688		/article/skin-care/foods-that-make-your-skin-glow
+Redirect 301 		/profile/sten_mac		/article/gaming/best-games-for-kids
+Redirect 301 		/profile/abid_ali		/article/people/abid-ali
+Redirect 301 		/profile/tressa_gail		/article/people/teresa-gali-izrad
+Redirect 301 		/profile/packzia_india		/article/business/packzia-india
+Redirect 301 		/index.php/Ayurvedic_Doctors_On_South_Kolkata		/article/medical/doctors-in-south-kolkata
+Redirect 301 		/index.php/35_Ideal_Online_Clothing_Stores_For_Men		/article/clothing-guide/mens-clothing/online-clothing-store-for-mens
+Redirect 301 		/profile/devs_kumar		/article/people/dev-kumar
+Redirect 301 		/forum/viewthread.php?tid=1639807		/article/virus/covid-19
+Redirect 301 		/index.php/Finger_Print_Doorway_Locks_Are_Essential_To_Security		/article/services/fingerprint-locks
+Redirect 301 		/profile/mr_lavicheats		/article/people/lavicheats
+Redirect 301 		/profile/johnny_dickerson		/article/people/jhon-dickerson
+Redirect 301 		/profile/steve_stephanopolis		/article/people/steve-stephanopoulos
+Redirect 301 		/forum/viewthread.php?tid=1169724		/article/software/how-to-change-your-keyboard-layout
+Redirect 301 		/forum/viewthread.php?tid=1647915		/article/food/7-eleven-store-in-japan
+Redirect 301 		/profile/advert_alex		/article/people/advert-alex
+Redirect 301 		/profile/nikjali_aryan		/article/people/nikjali-aryan
+Redirect 301 		/index.php/Is_Sports_Betting_Application_A_Scam		/article/sports/sports-betting
+Redirect 301 		/profile/morean_jeo		/article/content/korean-cuisine
+Redirect 301 		/profile/priya_ahuja		/article/people/bruce-wayne
+Redirect 301 		/profile/samarth_mishra		/article/people/smarth-mishra
+Redirect 301 		/post/162242/Juliet-Ibrahim-Scandalized		/article/people/juliet-ibrahim
+Redirect 301 		/forum/viewthread.php?tid=676136		/article/china/the-prince-of-tennis
+Redirect 301 		/forum/viewthread.php?tid=1169724		/article/things/tip-to-sell-unwanted-gold
+Redirect 301 		/index.php/Iraq_Afghanistan_Battle_Veterans_Struggle_With_Fight_Trauma		/article/war/effects-of-war-in-afghanistan
+Redirect 301 		/index.php/Fashion_Jewelry_-_Jewelry_The_Brides_Ought_To_Put_On_On_Their_Wedding_Ceremony		/article/jewelry/top-10-jewelry-shops
+Redirect 301 		/post/182213/Get-Well-Arrangements		/article/people/how-to-wish-sick-people-to-get-better
+Redirect 301 		/posts/town-planning-consultants-melbourne		/article/content/planes-of-motion
+Redirect 301 		/posts/vince-offer-2020-3		/article/people/vince-offer
+Redirect 301 		/posts/pvc-pipe-uni-bell		/article/business/pvc-pipe
+Redirect 301 		/forum/viewthread.php?tid=1169724		/article/software/windows-vista
+
+Redirect 301 		/forum/viewthread.php?tid=558403		/article/drawing/how-to-draw-a-cat
+Redirect 301 		/index.php/The_Reasons_Why_Hiring_A_Lawyer_Is_A_Must_For_Personal_Injury_Cases		/article/services/reasons-why-you-should-hire-a-lawyer
+Redirect 301 		/posts/situa-judi-online-terbaik		/article/gaming/gambling-sites
+Redirect 301 		/post/40140/Roadworthy-Certificate-Melbourne		/article/companies/which-car-companies-have-the-best-deals-in-the-usa
+Redirect 301 		/post/194250/Finger-Alert-Suppliers		/article/services/finger-alert-doors
+Redirect 301 		/post/148135/american-airlines-reservations		/article/services/american-airlines
+Redirect 301 		/forum/viewthread.php?tid=1187940		/article/things/jupas-and-amp-non-jupas
+Redirect 301 		/forum/viewthread.php?tid=1097030		/article/comics/chinese-best-seller
+Redirect 301 		/index.php/Akkubohrschrauber_Oder_Bohrer_Im_Vergleich:_Die_Tipps_Der_Profis		/article/services/cordless-drills
+Redirect 301 		/index.php/A_Take_A_Look_At_Important_Steps_For_Successful_Event_Management		/article/services/tips-for-event-management
+Redirect 301 		/post/98995/SeaCarotene-Marine-Biomass-		/article/energy/marine-biomass
+Redirect 301 		/posts/beautiful-lake-to-visit		/article/content/lakes-to-visit-in-usa
+Redirect 301 		/posts/quadro-rtx-8000-graphic-card		/article/business/what-is-quadro-rtx
+Redirect 301 		/posts/y2mata-fast-youtube-video-downloader		/article/web/digital-marketing
+Redirect 301 		/forum/viewthread.php?tid=1677127		/article/food/best-japanese-restaurants
+Redirect 301 		/forum/viewthread.php?tid=102040		/article/gaming/star-wars
+Redirect 301 		/index.php/New_Child_Gift_Baskets_Send_New_Child_Flowers_Gifts		/article/services/gift-basket
+Redirect 301 		/profile/freddy_ng		/article/people/freggy-ng
+Redirect 301 		/posts/sports-bags-by-maxmyer		/article/things/best-sports-bags
+Redirect 301 		/post/26060/Auto-Service-in-Nowra		/article/services/mechanics
+Redirect 301 		/posts/contoh-judul-skripsi-psikologi-lengkap		/article/social/how-to-write-a-good-thesis-title
+Redirect 301 		/forum/viewthread.php?tid=930639		/article/people/wong-kar
+Redirect 301 		/index.php/What_Allows_Think_Must_Weight_Loss_Supplements		/article/medical/weight-loss-supplements
+Redirect 301 		/index.php/Stainless-steel_Ladle_Cooking_Area_Steel_Ladle_Steel_Ladle_Kitchen_Steel_Ladles_Devices		/article/things/stainless-steel-kitchen-utensils
+Redirect 301 		/posts/escorts-farmtrac-powermaxx-series		/article/business/escorts-agri-machinery
+Redirect 301 		/posts/rent-sheesham-wood-home-furniture-online-in-pune		/article/business/sheesham-wood
+Redirect 301 		/post/77988/Home-service-provider-app-urbanclap-clone-TaskRabbit-Script		/article/business/br-softech
+Redirect 301 		/forum/viewthread.php?tid=668594		/article/comics/ghost-comics
+Redirect 301 		/forum/viewthread.php?tid=469792		/article/things/ear-piercing
+Redirect 301 		/index.php/MADOKEKI_Makeup_Reviews_Tutorials_And_Beauty		/article/reviews/make-up-product-reviews
+Redirect 301 		/index.php/Quickest_Way_To_Lose_Weight_Essential_Info_On_Losing_Weight_Quickly		/article/medical/quickest-ways-to-lose-weight
+Redirect 301 		/posts/phoneday-com-visit-now		/article/electronics/samsung-galaxy-a20s
+Redirect 301 		/post/140720/install-a-printer-printer-installation		/article/services/printers
+Redirect 301 		/posts/hamur-yogurma-makinesi-modelleri-ve-fiyatlari		/article/electronics/dough-kneading-machine
+Redirect 301 		/forum/viewthread.php?tid=243412		/article/movies/oath-of-love-story
+Redirect 301 		/forum/viewthread.php?tid=1088943		/article/news/psychological-testing
+Redirect 301 		/index.php/HP_Laptop_Computer_Desktops_-_A_Evaluate_Of_The_HP_ProBook_4710		/article/reviews/hp-pro-book-4710s
+Redirect 301 		/index.php/The_A_To_Z_Of_Learn_How_To_Have_Wholesome_Skin		/article/medical/how-to-have-wholesome-skin
+Redirect 301 		/posts/serviced-apartments-in-liverpool		/article/business/service-apartments-in-liverpool
+Redirect 301 		/posts/jet-ski-in-andaman		/article/things/jet-ski-in-andaman
+Redirect 301 		/post/136176/Pay-essay-writer-Paper-Screappers		/article/business/paper-scappers
+Redirect 301 		/posts/d-nlod-f-lm-hobbs-and-shaw-2019		/article/movies/hobbs-and-shaw
+Redirect 301 		/forum/viewthread.php?tid=1055344		/article/people/how-to-teach-a-kid-kindness
+Redirect 301 		/index.php/Erectile_Dysfunction_Medication_In_Comfortable_Drinks		/article/medical/erectile-disinfection
+Redirect 301 		/index.php/Discovering_The_Correct_Combination_To_Your_Mixture_Skin		/article/reviews/combination-skin
+Redirect 301 		/post/144729/Hospedagem-No-Brasil		/article/business/accommodations-in-brazil
+Redirect 301 		/post/118939/Xicom-Review-Vimeo-		/article/business/xicom-technologies-ltd
+Redirect 301 		/post/93524/OtherLinks-Clothing-Brand-Breaks-the-Streetwear-Template-		/article/business/otherlink-clothing-brand
+Redirect 301 		/forum/viewthread.php?tid=1590956		/article/china/kowloon-tong
+Redirect 301 		/forum/viewthread.php?tid=1116453		/article/things/orange-spider
+
+Redirect 301 		/index.php/Fundamental_Information_And_Learn_How_To_Determine_Skin_Care_Products_That_May_Work_Finest_For_You		/article/reviews/how-to-determine-the-best-skincare-products
+Redirect 301 		/post/148795/personal-loan-vintage-finance		/article/business/debt-snowball-method
+Redirect 301 		/post/169270/Plywood-Manufacturers-in-India		/article/business/plywood-manufacturers
+Redirect 301 		/posts/5-pro-tips-for-workout-at-home-with-or-without-fitness-equipment		/article/social/tips-for-workout
+Redirect 301 		/forum/viewthread.php?tid=1221014		/article/people/ruby-lin
+Redirect 301 		/article/people/doctor-zhao-hanqing		/article/people/dr-zhao-hanqig
+Redirect 301 		/index.php/The_Best_Android_Games_Of_2012		/article/things/best-andriod-games
+Redirect 301 		/post/158711/Rhinoplasty-Specialist-New-York-		/article/medicine/rhinoplasty-in-new-york
+Redirect 301 		/post/167422/Monitor-Backlinks-with-Linkquidator		/article/business/linkquidator
+Redirect 301 		/post/53612/Tour-Agency-in-Dubai		/article/business/travel-agencies-in-dubai
+Redirect 301 		/posts/visa-vale-vida-plan-social		/article/movies/parker
+Redirect 301 		/forum/viewthread.php?tid=1683590		/article/software/whatsapp-tips-and-tricks
+Redirect 301 		/category/best-brands/		/article/china/best-brands
+Redirect 301 		/index.php/4_Facts_To_Consider_About_Fat_Burning_Supplements		/article/reviews/facts-for-fat-burning
+Redirect 301 		/posts/unbelievably-fabulous-life-of-kirstybetarelli		/article/people/kirsty-bertarelli
+Redirect 301 		/post/114445/SEO-Services-in-Toronto		/article/business/seo-services-in-toronto
+Redirect 301 		/post/67798/Digital-marketing-companies-in-Dubai		/article/business/digital-marketing-agencies-in-dubai
+Redirect 301 		JS/post/52703/Life-Insurance-in-Dubai		/article/business/life-insurance-in-dubai
+Redirect 301 		/forum/archiver/?tid-608264.html		/article/gaming/naruto-video-gaming-list
+
+Redirect 301 		/index.php/Dish_Washers_For_Modular_Kitchens_In_Noida		/article/things/modular-kitchens
+Redirect 301 		/post/124081/New-Hollywood-Movies-Torrent		/article/content/best-torrent-sites
+Redirect 301 		/post/105722/O-Fallon-Tree-Service		/article/business/ofallon-tree-services
+Redirect 301 		/post/100572/Kids-Bike-Accessories-in-Dubai		/article/social/bicycle-accessories-in-dubai
+Redirect 301 		/forum/viewthread.php?tid=1666271		/article/news/european-christmas-markets
+Redirect 301 		/forum/forumdisplay.php?fid=324&page=2		/article/software/ebook
+Redirect 301 		/story.php?title=alfie-parson-simple-tricks-and-tips-on-managing-your-time-and-effort-center-for-skill-		/article/tips-and-tricks/time-management
+Redirect 301 		/posts/bruc-bond-executive-eyal-nachum		/article/companies/bruc-bond
+Redirect 301 		lucidhut.com/posts/visa-vale-consulta-tarjeta-verde		/article/business/cf-martin
+Redirect 301 		/?page_no=1		/article/things/backpacks-for-travelling
+
+
+Redirect 301 /forum/viewthread.php?tid=1666271 /article/news/european-christmas-markets
+Redirect 301 /forum/viewthread.php?tid=1666271 /article/things/christmas-tree-in-europe
+Redirect 301 /forum/viewthread.php?tid=1677720 /article/gaming/how-hong-kong-is-winning-at-esports
+Redirect 301 /forum/redirect.php?fid=189&tid=1396896&goto=nextnewset /article/china/technical-companies-in-china
+Redirect 301 /forum/viewthread.php?tid=885649&extra=page%3D58  /article/china/concerts-in-china
+Redirect 301 /article/people/doctor-zhao-hanqing /article/people/dr-zhao-hanqig
+Redirect 301 /category/skin-care/  /article/skin-care/chinese-skincare-brands
+Redirect 301 /forum/redirect.php?fid=199&tid=1005971&goto=nextnewset /article/people/xinglin
+Redirect 301 /forum/viewthread.php?tid=904626&extra=page%3D207 /article/things/difference-between-acid-and-alkali
+Redirect 301 /forum/viewthread.php?tid=1683590 /article/software/whatsapp-tips-and-tricks
+Redirect 301 /forum/redirect.php?fid=293&tid=374165&goto=nextnewset  /article/things/han-dynasty
+Redirect 301 /forum/viewthread.php?tid=1605304&extra=page%3D81 /article/things/gundam-seed-destiny-story
+Redirect 301 /forum/redirect.php?fid=191&tid=1683210&goto=nextnewset /article/software/adobe-8-specifications  
+
+
+Redirect 301 /forum/archiver/?tid-1194434.html /article/software/computer-software       
+Redirect 301 /forum/archiver/?tid-608264.html  /article/gaming/naruto-video-gaming-list        
+#Redirect 301 /forum/archiver/?tid-956909-page-18.html         
+Redirect 301 /forum/forumdisplay.php?fid=324&page=2  /article/software/ebook       
+Redirect 301 /forum/redirect.php?fid=4&tid=1657648&goto=nextoldset /article/news/objectives-invented-by-japanese       
+Redirect 301 /forum/redirect.php?tid=1196562&goto=lastpost /article/gaming/chinese-game-shows        
+Redirect 301 /forum/redirect.php?tid=1648534&goto=lastpost /article/people/patrick-star        
+Redirect 301 /forum/redirect.php?tid=1659840&goto=newpost  /article/gaming/pokemon       
+Redirect 301 /forum/viewthread.php?tid=1055344 /article/people/how-to-teach-a-kid-kindness       
+Redirect 301 /forum/viewthread.php?tid=1116453 /article/things/orange-spider       
+Redirect 301 /forum/viewthread.php?tid=1118646&extra=page%3D57 /article/people/why-do-teens-deceive-oneself        
+Redirect 301 /forum/viewthread.php?tid=1221014 /article/people/ruby-lin        
+Redirect 301 /forum/viewthread.php?tid=1322439&extra=page%3D2  /article/software/traditional-chinese-installation-version        
+Redirect 301 /forum/viewthread.php?tid=1590956 /article/china/kowloon-tong       
+Redirect 301 /forum/viewthread.php?tid=1646307&extra=page%3D1  /article/food/what-are-instant-noodles-made-up-of       
+Redirect 301 /forum/viewthread.php?tid=1683694&extra=page%3D1&frombbs=1  /article/gaming/chinese-game-list       
+Redirect 301 /forum/viewthread.php?tid=1683694&extra=page%3D1&frombbs=1  /article/gaming/shooter-games   
+
+Redirect 301 /forum/viewthread.php?tid=1199417&extra=page%3D8  /article/comics/doraemon        
+
+Redirect 301 /forum/redirect.php /
+Redirect 301 /forum/viewthread.php /
+Redirect 301 /forum/attachment.php /
+
+Redirect 301 /article/clothing-guide/autumn-and-winter-trends-2020 /article/china/autumn-and-winter-trends       
+Redirect 301 /category/best-brands/  /article/china/best-brands    
+
+Redirect 301 /posts/visa-vale-consultar-saldo-aprende-como-se-hace /article/things/panasonic-washing-machine-specifications        
+
+#Redirect 301 /lauriell-black-wrap-front-crepe-midi-dress-p-119 
+#Redirect 301 /reviews article/interior-design/difference-between-interior-designer-and-interior-decorator
+
+<Files 403.shtml>
+order allow,deny
+allow from all
+</Files>
+
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType text/html "access plus 1 year"
+    ExpiresByType image/gif "access plus 1 year"
+    ExpiresByType image/jpeg "access plus 1 year"
+    ExpiresByType image/png "access plus 1 year"
+    ExpiresByType text/css "access plus 1 year"
+    ExpiresByType application/javascript "access plus 1 year"
+</IfModule>
+
+<IfModule mod_headers.c>
+    <FilesMatch "\.(html|css|js|png|jpg|gif)$">
+        Header set Cache-Control "max-age=31536000, public"
+    </FilesMatch>
+</IfModule>
+
+# php -- BEGIN cPanel-generated handler, do not edit
+# Set the “ea-php74” package as the default “PHP” programming language.
+<IfModule mime_module>
+  AddHandler application/x-httpd-ea-php74 .php .php7 .phtml
+</IfModule>
+# php -- END cPanel-generated handler, do not edit
